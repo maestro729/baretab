@@ -14,7 +14,7 @@ Most tab managers either lock basic features behind a 60-tab paywall, hijack you
 
 | Export JSON | Local Backup Files |
 | :---: | :---: |
-| <img src="screenshots/export.jpg" width="300" alt="Export JSON"> | <img src="screenshots/local_first.png" width="300" alt="Local Backup Files"> |
+| <img src="screenshots/export.png" width="300" alt="Export JSON"> | <img src="screenshots/local_first.png" width="300" alt="Local Backup Files"> |
 | Export all sessions and backups directly to your device. | Pure local `.json` files — no cloud, no account needed. |
 
 | 2-Step Safe Delete (`Sure?`) | Empty State | Import JSON |
