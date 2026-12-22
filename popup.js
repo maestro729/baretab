@@ -180,7 +180,7 @@ importBtn.addEventListener("click", () => {
   importFile.click();
 });
 
-// Supports BareTab, previous names (EasyTab/TabSafe), and Session Buddy JSON formats
+// Supports BareTab and Session Buddy JSON formats
 importFile.addEventListener("change", (event) => {
   const file = event.target.files[0];
   if (!file) return;
