@@ -5,6 +5,23 @@ Minimalist, local-first Chrome tab session manager with automatic crash recovery
 ## Why BareTab?
 Most tab managers either lock basic features behind a 60-tab paywall, hijack your New Tab page, or lose your sessions when Chrome crashes. BareTab does one thing well: it saves and restores your tabs locally, fast.
 
+## Screenshots
+
+| Main Menu | Auto-Backups (Expanded) |
+| :---: | :---: |
+| <img src="screenshots/main_menu.png" width="300" alt="Main Menu"> | <img src="screenshots/auto_back_ups.png" width="300" alt="Auto-Backups"> |
+| Clean dark-mode interface with saved sessions and crash recovery. | View up to 10 automatic local snapshots with one click. |
+
+| Export JSON | Local Backup Files |
+| :---: | :---: |
+| <img src="screenshots/export.jpg" width="300" alt="Export JSON"> | <img src="screenshots/local_first.png" width="300" alt="Local Backup Files"> |
+| Export all sessions and backups directly to your device. | Pure local `.json` files — no cloud, no account needed. |
+
+| 2-Step Safe Delete (`Sure?`) | Empty State | Import JSON |
+| :---: | :---: | :---: |
+| <img src="screenshots/are_you_sure.png" width="240" alt="Safe Delete Confirmation"> | <img src="screenshots/lets_delete.png" width="240" alt="Empty Sessions"> | <img src="screenshots/imported_sessions.png" width="240" alt="Imported Sessions"> |
+| Prevents accidental deletions without popups. | Clean state when sessions are cleared. | Restore from BareTab or Session Buddy backups. |
+
 ## Features
 - **One-Click Sessions:** Save your current window with a name and reopen it anytime.
 - **Automatic Crash Recovery:** Silently takes a local snapshot every 10 minutes (only when your tabs actually change) and keeps the last 10 backups.
