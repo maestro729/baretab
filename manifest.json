@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "BareTab",
+  "version": "1.0.0",
+  "description": "Minimalist, local-first tab session manager with automatic crash recovery. No accounts, no tracking, no bloat.",
+  "permissions": ["tabs", "storage", "alarms"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
