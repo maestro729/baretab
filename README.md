@@ -1,5 +1,8 @@
 # BareTab
 
+Chrome Web Store link:
+https://chromewebstore.google.com/detail/ciioaciipifkdjmehcknknhooadhfanb?utm_source=item-share-cb
+
 Minimalist, local-first Chrome tab session manager with automatic crash recovery. No accounts, no tracking, no AI bloat, no tab limits.
 
 ## Why BareTab?
